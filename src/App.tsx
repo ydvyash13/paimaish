@@ -28,6 +28,8 @@ import Testimonials from "./components/Testimonials";
 import ContactForm from "./components/ContactForm";
 import FAQSection from "./components/FAQSection";
 import { SERVICES } from "./data";
+import heroImage from "./assets/images/hero_interior_1779892769851.png";
+
 
 export default function App() {
   // Shared prefill state to sync CostEstimator selections with ContactForm values
@@ -89,7 +91,7 @@ export default function App() {
         {/* Underlay master render using our unique generated living room asset */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/src/assets/images/hero_interior_1779892769851.png"
+            src={heroImage}
             alt="Paimaish Luxury Living Space Design"
             referrerPolicy="no-referrer"
             className="w-full h-full object-cover select-none scale-102 filter brightness-[85%]"

@@ -1,4 +1,7 @@
 // Data and Types for Paimaish Luxury Interior Design App
+import kitchenImage from "./assets/images/kitchen_interior_1779892791663.png";
+import wardrobeImage from "./assets/images/wardrobe_interior_1779892811782.png";
+import heroImage from "./assets/images/hero_interior_1779892769851.png";
 
 export interface Service {
   id: string;
@@ -46,7 +49,7 @@ export const SERVICES: Service[] = [
     title: "Bespoke Modular Kitchens",
     description: "Ergonomic, high-end modular cuisines integrating elite German accessories and custom stonework.",
     icon: "chef-hat",
-    image: "/src/assets/images/kitchen_interior_1779892791663.png",
+    image: kitchenImage,
     details: [
       "German soft-close systems (Blum & Hafele)",
       "Premium quartz and Italian marble countertops",
@@ -59,7 +62,7 @@ export const SERVICES: Service[] = [
     title: "Luxury Wardrobes & Closets",
     description: "Premium floor-to-ceiling closets incorporating glass layouts, pull-out organizers, and leather finishes.",
     icon: "folder-kanban",
-    image: "/src/assets/images/wardrobe_interior_1779892811782.png",
+    image: wardrobeImage,
     details: [
       "Tinted acoustic glass and sleek aluminum profile doors",
       "Integrated micro-sensor warm LED strip profiles",
@@ -85,7 +88,7 @@ export const SERVICES: Service[] = [
     title: "Complete Turnkey Interior Execution",
     description: "End-to-end management spanning design layouts, material selections, construction, and final curation.",
     icon: "layers",
-    image: "/src/assets/images/hero_interior_1779892769851.png",
+    image: heroImage,
     details: [
       "Dedicated senior design consultant and project manager",
       "Accurate 3D renders prior to structural work",
@@ -102,7 +105,7 @@ export const PROJECTS: Project[] = [
     title: "The Emerald Penthouse",
     category: "turnkey",
     categoryLabel: "Turnkey Residence",
-    image: "/src/assets/images/hero_interior_1779892769851.png",
+    image: heroImage,
     size: "4,500 Sq Ft",
     duration: "14 Weeks",
     location: "DLF Phase 5, Gurugram",
@@ -114,7 +117,7 @@ export const PROJECTS: Project[] = [
     title: "Bespoke Matte Culinary Suite",
     category: "kitchen",
     categoryLabel: "Modular Kitchen",
-    image: "/src/assets/images/kitchen_interior_1779892791663.png",
+    image: kitchenImage,
     size: "320 Sq Ft",
     duration: "5 Weeks",
     location: "M3M Golf Estate, Gurugram",
@@ -126,7 +129,7 @@ export const PROJECTS: Project[] = [
     title: "Aura Walk-in Wardrobe",
     category: "wardrobe",
     categoryLabel: "Luxury Wardrobes",
-    image: "/src/assets/images/wardrobe_interior_1779892811782.png",
+    image: wardrobeImage,
     size: "240 Sq Ft",
     duration: "4 Weeks",
     location: "Vipul Belmonte, Sector 53",
