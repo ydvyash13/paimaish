@@ -1,0 +1,6 @@
+{
+  "name": "Paimaish - Luxury Interior Design",
+  "description": "Inspiring a Better Living - Premium Interior Design & Cost Estimator",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
